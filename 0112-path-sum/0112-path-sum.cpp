@@ -11,13 +11,28 @@
  */
 class Solution {
 public:
+
+    bool solve(TreeNode* root, int target){
+        if(!root){
+            return false;
+        }
+        if(root->left == NULL && root->right == NULL){
+            return (target == root->val) ? true : false;
+        }
+        target -= root->val;
+        bool left = solve(root->left, target);
+        bool right = solve(root->right, target);
+        return left || right;
+    }
+
     bool hasPathSum(TreeNode* root, int targetSum) {
         if(!root){
             return false;
         }
-        if(!root->left && !root->right){
-            return (root->val == targetSum);
+        if(root->left == NULL && root->right == NULL){
+            return (root->val == targetSum) ? true : false;
         }
-        return hasPathSum(root->left, targetSum - (root->val)) || hasPathSum(root->right, targetSum - (root->val));
+        targetSum -= root->val;
+        return solve(root->left, targetSum) || solve(root->right, targetSum);
     }
 };
