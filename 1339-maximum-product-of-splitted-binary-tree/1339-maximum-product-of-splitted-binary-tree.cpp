@@ -11,31 +11,35 @@
  */
 class Solution {
 public:
-    const int MOD = 1e9 + 7;
-    long long ans = 0;
-    long long totalSum;
-    long long findTotalSum(TreeNode* root){
+const int MOD = 1e9 + 7;
+    long long findSum(TreeNode* root, unordered_map<TreeNode*, long long>&mp){
         if(!root){
-            return 0LL;
+            return 0;
         }
-        return (1LL * root->val) + findTotalSum(root->left) + findTotalSum(root->right);
+        return mp[root] = root->val + findSum(root->left, mp) + findSum(root->right, mp);
     }
 
-    long long solve(TreeNode* root){
+    void solve(TreeNode* root, long long &ans, long long &totalSum, unordered_map<TreeNode*, long long>&mp){
         if(!root){
-            return 0LL;
+            return;
         }
-        long long leftSum = solve(root->left);
-        long long rightSum = solve(root->right);
-        long long currSubtreeSum = (leftSum + rightSum + (1LL * root->val));
-        ans = max(ans, (totalSum - currSubtreeSum) * currSubtreeSum);
-        return currSubtreeSum;
+        if(root->left){
+            ans = max(ans, mp[root->left] * (totalSum - mp[root->left]));
+        }
+        if(root->right){
+            ans = max(ans, mp[root->right] * (totalSum - mp[root->right]));
+        }
+
+        solve(root->left, ans, totalSum, mp);
+        solve(root->right, ans, totalSum, mp);
     }
 
     int maxProduct(TreeNode* root) {
-        totalSum = findTotalSum(root);
-        solve(root);
-        ans = ans % MOD;
-        return (int)ans;
+        unordered_map<TreeNode*, long long>mp;
+        findSum(root, mp);
+        long long totalSum = mp[root];
+        long long ans = -1;
+        solve(root, ans, totalSum, mp);
+        return ans % MOD;
     }
 };
