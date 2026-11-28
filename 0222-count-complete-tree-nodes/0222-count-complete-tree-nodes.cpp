@@ -11,6 +11,7 @@
  */
 class Solution {
 public:
+
     int heightLeft(TreeNode* root){
         TreeNode* temp = root;
         int h = 1;
@@ -42,10 +43,8 @@ public:
         }
         return 1 + solve(root->left) + solve(root->right);
     }
+
     int countNodes(TreeNode* root) {
-        if(!root){
-            return 0;
-        }
         return solve(root);
     }
 };
