@@ -11,30 +11,38 @@
  */
 class Solution {
 public:
-    TreeNode* solve(TreeNode* root, unordered_set<int>&st, vector<TreeNode*>&res){
+
+    TreeNode* solve(TreeNode* root, vector<TreeNode*>&ans, unordered_set<int>todelete){
         if(!root){
-            return root;
+            return NULL;
         }
-        root->left = solve(root->left, st, res);
-        root->right = solve(root->right, st, res);
-        if(st.count(root->val)){
-            if(root->left)
-                res.push_back(root->left);
-            if(root->right)
-                res.push_back(root->right);
+        root->left = solve(root->left, ans, todelete);
+        root->right = solve(root->right, ans, todelete);
+        
+        if(todelete.count(root->val)){
+            if(root->left){
+                ans.push_back(root->left);
+            }
+            if(root->right){
+                ans.push_back(root->right);
+            }
             return NULL;
         }
         else{
             return root;
         }
     }
+
     vector<TreeNode*> delNodes(TreeNode* root, vector<int>& to_delete) {
-        unordered_set<int>st(to_delete.begin(), to_delete.end());
-        vector<TreeNode*>res;
-        solve(root, st, res);
-        if(!st.count(root->val)){
-            res.push_back(root);
+        unordered_set<int>todelete;
+        for(int i = 0; i < to_delete.size(); i++){
+            todelete.insert(to_delete[i]);
         }
-        return res;
+        vector<TreeNode*>ans;
+        solve(root, ans, todelete);
+        if(!todelete.count(root->val)){
+            ans.push_back(root);
+        }
+        return ans;
     }
 };
