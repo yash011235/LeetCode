@@ -1,30 +1,40 @@
-/**
- * Definition for a binary tree node.
- * struct TreeNode {
- *     int val;
- *     TreeNode *left;
- *     TreeNode *right;
- *     TreeNode() : val(0), left(nullptr), right(nullptr) {}
- *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}
- *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}
- * };
- */
 class Solution {
 public:
     int ans = 0;
-    //mn, mx
-    void solve(TreeNode* root, int mn, int mx){
-        if(!root){
+    unordered_map<TreeNode*, pair<int, int>> mp; // max, min
+
+    pair<int, int> findMinMax(TreeNode* root) {
+        if (!root) {
+            return {INT_MIN, INT_MAX};
+        }
+
+        auto l = findMinMax(root->left);
+        auto r = findMinMax(root->right);
+
+        int mn = min({root->val, l.second, r.second});
+        int mx = max({root->val, l.first, r.first});
+
+        mp[root] = {mx, mn};
+        return mp[root];
+    }
+
+    void solve(TreeNode* root) {
+        if (!root) {
             return;
         }
-        mn = min(mn, root->val);
-        mx = max(mx, root->val);
-        ans = max(ans, mx - mn);
-        solve(root->left, mn, mx);
-        solve(root->right, mn, mx);
+
+        pair<int, int> temp = mp[root];
+
+        ans = max(ans, max(temp.first - root->val,
+                           root->val - temp.second));
+
+        solve(root->left);
+        solve(root->right);
     }
+
     int maxAncestorDiff(TreeNode* root) {
-        solve(root, INT_MAX, INT_MIN);
+        findMinMax(root);
+        solve(root);
         return ans;
     }
 };
