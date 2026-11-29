@@ -102,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1325-delete-leaves-with-a-given-value](https://github.com/yash011235/LeetCode/tree/master/1325-delete-leaves-with-a-given-value) |
 | [1339-maximum-product-of-splitted-binary-tree](https://github.com/yash011235/LeetCode/tree/master/1339-maximum-product-of-splitted-binary-tree) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/yash011235/LeetCode/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
+| [1530-number-of-good-leaf-nodes-pairs](https://github.com/yash011235/LeetCode/tree/master/1530-number-of-good-leaf-nodes-pairs) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/yash011235/LeetCode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Binary Tree
 |  |
@@ -132,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1325-delete-leaves-with-a-given-value](https://github.com/yash011235/LeetCode/tree/master/1325-delete-leaves-with-a-given-value) |
 | [1339-maximum-product-of-splitted-binary-tree](https://github.com/yash011235/LeetCode/tree/master/1339-maximum-product-of-splitted-binary-tree) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/yash011235/LeetCode/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
+| [1530-number-of-good-leaf-nodes-pairs](https://github.com/yash011235/LeetCode/tree/master/1530-number-of-good-leaf-nodes-pairs) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/yash011235/LeetCode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Depth-First Search
 |  |
@@ -161,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1325-delete-leaves-with-a-given-value](https://github.com/yash011235/LeetCode/tree/master/1325-delete-leaves-with-a-given-value) |
 | [1339-maximum-product-of-splitted-binary-tree](https://github.com/yash011235/LeetCode/tree/master/1339-maximum-product-of-splitted-binary-tree) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/yash011235/LeetCode/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
+| [1530-number-of-good-leaf-nodes-pairs](https://github.com/yash011235/LeetCode/tree/master/1530-number-of-good-leaf-nodes-pairs) |
 ## Binary Lifting
 |  |
 | ------- |
@@ -381,4 +384,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0979-distribute-coins-in-binary-tree](https://github.com/yash011235/LeetCode/tree/master/0979-distribute-coins-in-binary-tree) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/yash011235/LeetCode/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
+| [1530-number-of-good-leaf-nodes-pairs](https://github.com/yash011235/LeetCode/tree/master/1530-number-of-good-leaf-nodes-pairs) |
 <!---LeetCode Topics End-->
