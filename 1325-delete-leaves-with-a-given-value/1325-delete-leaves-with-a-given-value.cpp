@@ -11,35 +11,35 @@
  */
 class Solution {
 public:
-    unordered_map<TreeNode*, bool>mp;
 
-    bool solve(TreeNode* root, int target){
+    pair<TreeNode*, bool> solve(TreeNode* root, int target){
         if(!root){
-            return true;
+            return {NULL, true};
         }
-        bool left = solve(root->left, target);
-        bool right = solve(root->right, target);
+        auto l = solve(root->left, target);
+        auto r = solve(root->right, target);
+        root->left = l.first;
+        root->right = r.first;
 
-        if(root->val != target){
-            return mp[root] = false;
+        pair<TreeNode*, bool>curr;
+        if(root->val == target && l.second && r.second){
+            curr.second = true;
         }
-        return mp[root] = left && right;
+        else{
+            curr.second = false;
+        }
+
+        if(curr.second){
+            curr.first = NULL;
+        }
+        else{
+            curr.first = root;
+        }
+        return curr;
     }
 
-    TreeNode* DeleteLeaves(TreeNode* root){
-        if(!root){
-            return NULL;
-        }
-        if(mp[root]){
-            return NULL;
-        }
-        root->left = DeleteLeaves(root->left);
-        root->right = DeleteLeaves(root->right);
-        return root;
-    }
 
     TreeNode* removeLeafNodes(TreeNode* root, int target) {
-        solve(root, target);
-        return DeleteLeaves(root);
+        return solve(root, target).first;
     }
 };
