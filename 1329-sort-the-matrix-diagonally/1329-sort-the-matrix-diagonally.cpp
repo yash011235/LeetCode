@@ -6,23 +6,22 @@ public:
 
         unordered_map<int, vector<int>> mp;
 
-        // Store elements according to their diagonal
-        for (int r = 0; r < m; r++) {
-            for (int c = 0; c < n; c++) {
-                mp[r - c].push_back(mat[r][c]);
+        for(int i = 0; i < m; i++){
+            for(int j = 0; j < n; j++){
+                int d = i - j;
+                mp[d].push_back(mat[i][j]);
             }
         }
 
-        // Sort every diagonal
-        for (auto &[key, v] : mp) {
+        for(auto& [d, v] : mp){
             sort(v.rbegin(), v.rend());
         }
 
-        // Put sorted elements back
-        for (int r = 0; r < m; r++) {
-            for (int c = 0; c < n; c++) {
-                mat[r][c] = mp[r - c].back();
-                mp[r - c].pop_back();
+        for(int i = 0; i < m; i++){
+            for(int j = 0; j < n; j++){
+                int d = i - j;
+                mat[i][j] = mp[d].back();
+                mp[d].pop_back();
             }
         }
 
