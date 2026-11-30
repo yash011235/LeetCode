@@ -3,10 +3,17 @@ public:
     bool isToeplitzMatrix(vector<vector<int>>& matrix) {
         int m = matrix.size();
         int n = matrix[0].size();
-        for(int i = 0; i < m - 1; i++){
-            for(int j = 0; j < n - 1; j++){
-                if(matrix[i][j] != matrix[i + 1][j + 1]){
-                    return false;
+        unordered_map<int, int>mp;
+        for(int i = 0; i < m; i++){
+            for(int j = 0; j < n; j++){
+                int d = i - j;
+                if(mp.count(d)){
+                    if(mp[d] != matrix[i][j]){
+                        return false;
+                    }
+                }
+                else{
+                    mp[d] = matrix[i][j];
                 }
             }
         }
