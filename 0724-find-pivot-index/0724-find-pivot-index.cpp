@@ -1,17 +1,14 @@
 class Solution {
 public:
     int pivotIndex(vector<int>& nums) {
-        long long sum = 0;
-        int n = nums.size();
-        for(int i = 0; i < n; i++){
-            sum += 1LL * nums[i];
-        }
-        long long curr = 0;
-        for(int i = 0; i < n; i++){
-            if(curr == sum - nums[i] - curr){
+        int total = accumulate(nums.begin(), nums.end(), 0);
+        int leftSum = 0;
+        for(int i = 0; i < nums.size(); i++){
+            int left = total - nums[i];
+            if(2 * leftSum == left){
                 return i;
             }
-            curr += nums[i];
+            leftSum += nums[i];
         }
         return -1;
     }
