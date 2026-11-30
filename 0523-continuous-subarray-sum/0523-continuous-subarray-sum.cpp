@@ -4,12 +4,13 @@ public:
         int n = nums.size();
         unordered_map<int, int>mp;
         int sum = 0;
-        mp[0] = -1;
+        mp[0] = -1; 
         for(int i = 0; i < n; i++){
             sum += nums[i];
             if(mp.count(sum % k)){
-                if(i - mp[sum % k] >= 2)
-                return true;
+                if(i - mp[sum % k] >= 2){
+                    return true;
+                }
             }
             else{
                 mp[sum % k] = i;
