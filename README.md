@@ -261,6 +261,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0345-reverse-vowels-of-a-string](https://github.com/yash011235/LeetCode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0881-boats-to-save-people](https://github.com/yash011235/LeetCode/tree/master/0881-boats-to-save-people) |
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/yash011235/LeetCode/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
+| [1750-minimum-length-of-string-after-deleting-similar-ends](https://github.com/yash011235/LeetCode/tree/master/1750-minimum-length-of-string-after-deleting-similar-ends) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/yash011235/LeetCode/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 ## Sorting
 |  |
@@ -334,6 +335,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0257-binary-tree-paths](https://github.com/yash011235/LeetCode/tree/master/0257-binary-tree-paths) |
 | [0345-reverse-vowels-of-a-string](https://github.com/yash011235/LeetCode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0988-smallest-string-starting-from-leaf](https://github.com/yash011235/LeetCode/tree/master/0988-smallest-string-starting-from-leaf) |
+| [1750-minimum-length-of-string-after-deleting-similar-ends](https://github.com/yash011235/LeetCode/tree/master/1750-minimum-length-of-string-after-deleting-similar-ends) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/yash011235/LeetCode/tree/master/3863-minimum-operations-to-sort-a-string) |
 ## Quicksort
 |  |
