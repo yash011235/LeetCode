@@ -5,21 +5,26 @@ public:
         int n = nums.size();
         sort(nums.begin(), nums.end());
 
-       
+        // Precompute powers of 2
         vector<int> pow2(n, 1);
         for (int i = 1; i < n; i++) {
             pow2[i] = (pow2[i - 1] * 2) % mod;
         }
 
         int total = 0;
-        for (int i = 0; i < n; i++) {
-            if (2 * nums[i] > target) {
-                break;
+        int left = 0, right = n - 1;
+
+        while (left <= right) {
+            if (nums[left] + nums[right] <= target) {
+                // Any subset of elements between (left + 1) and right can be paired with nums[left]
+                total = (total + pow2[right - left]) % mod;
+                left++;
+            } else {
+                // Sum is too big, shrink the maximum element
+                right--;
             }
-            int left = target - nums[i];
-            int idx = upper_bound(nums.begin() + i, nums.end(), left) - nums.begin() - 1;
-            total = (total + pow2[idx - i]) % mod;
         }
+
         return total;
     }
 };
