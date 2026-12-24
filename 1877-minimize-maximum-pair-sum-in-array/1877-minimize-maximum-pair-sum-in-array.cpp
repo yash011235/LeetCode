@@ -1,12 +1,17 @@
 class Solution {
 public:
     int minPairSum(vector<int>& nums) {
-        int n = nums.size();
         sort(nums.begin(), nums.end());
-        int mx = 0;
-        for(int i = 0; i < (n / 2); i++){
-            mx = max(mx, nums[i] + nums[n - i - 1]);
+        int i = 0;
+        int n = nums.size();
+        int j = n - 1;
+        int ans = INT_MIN;
+        while(i < j){
+            if(nums[i] + nums[j] >= ans){
+                ans = nums[i] + nums[j];
+            }
+            i++;j--;
         }
-        return mx;
+        return ans;
     }
 };
