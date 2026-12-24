@@ -13,23 +13,21 @@ public:
         vowels.insert('I');
         vowels.insert('O');
         vowels.insert('U');
-
-        vector<int>chars;
-        for(int i = 0; i < s.size(); i++){
-            if(vowels.count(s[i])){
-                chars.push_back(i);
-            }
-        }
+        int n = s.size();
         int i = 0;
-        int n = chars.size();
-        if(n == 0 || n == 1){
-            return s;
-        }
         int j = n - 1;
-        while(chars[i] < chars[j]){
-            swap(s[chars[i]], s[chars[j]]);
-            i++;
-            j--;
+        while(i < j){
+            while(i < n && i < j && !vowels.count(s[i])){
+                i++;
+            }
+            while(j >= 0 && i < j && !vowels.count(s[j])){
+                j--;
+            }
+            if(i < j){
+                swap(s[i], s[j]);
+                i++;
+                j--;
+            }
         }
         return s;
     }
