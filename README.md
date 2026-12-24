@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/yash011235/LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [0523-continuous-subarray-sum](https://github.com/yash011235/LeetCode/tree/master/0523-continuous-subarray-sum) |
 | [0645-set-mismatch](https://github.com/yash011235/LeetCode/tree/master/0645-set-mismatch) |
+| [0763-partition-labels](https://github.com/yash011235/LeetCode/tree/master/0763-partition-labels) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/yash011235/LeetCode/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/yash011235/LeetCode/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [1110-delete-nodes-and-return-forest](https://github.com/yash011235/LeetCode/tree/master/1110-delete-nodes-and-return-forest) |
@@ -260,6 +261,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/yash011235/LeetCode/tree/master/0151-reverse-words-in-a-string) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/yash011235/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0345-reverse-vowels-of-a-string](https://github.com/yash011235/LeetCode/tree/master/0345-reverse-vowels-of-a-string) |
+| [0763-partition-labels](https://github.com/yash011235/LeetCode/tree/master/0763-partition-labels) |
 | [0881-boats-to-save-people](https://github.com/yash011235/LeetCode/tree/master/0881-boats-to-save-people) |
 | [0962-maximum-width-ramp](https://github.com/yash011235/LeetCode/tree/master/0962-maximum-width-ramp) |
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/yash011235/LeetCode/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
@@ -338,6 +340,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/yash011235/LeetCode/tree/master/0151-reverse-words-in-a-string) |
 | [0257-binary-tree-paths](https://github.com/yash011235/LeetCode/tree/master/0257-binary-tree-paths) |
 | [0345-reverse-vowels-of-a-string](https://github.com/yash011235/LeetCode/tree/master/0345-reverse-vowels-of-a-string) |
+| [0763-partition-labels](https://github.com/yash011235/LeetCode/tree/master/0763-partition-labels) |
 | [0988-smallest-string-starting-from-leaf](https://github.com/yash011235/LeetCode/tree/master/0988-smallest-string-starting-from-leaf) |
 | [1750-minimum-length-of-string-after-deleting-similar-ends](https://github.com/yash011235/LeetCode/tree/master/1750-minimum-length-of-string-after-deleting-similar-ends) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/yash011235/LeetCode/tree/master/3863-minimum-operations-to-sort-a-string) |
@@ -365,6 +368,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/yash011235/LeetCode/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0561-array-partition](https://github.com/yash011235/LeetCode/tree/master/0561-array-partition) |
 | [0605-can-place-flowers](https://github.com/yash011235/LeetCode/tree/master/0605-can-place-flowers) |
+| [0763-partition-labels](https://github.com/yash011235/LeetCode/tree/master/0763-partition-labels) |
 | [0881-boats-to-save-people](https://github.com/yash011235/LeetCode/tree/master/0881-boats-to-save-people) |
 | [0976-largest-perimeter-triangle](https://github.com/yash011235/LeetCode/tree/master/0976-largest-perimeter-triangle) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/yash011235/LeetCode/tree/master/1877-minimize-maximum-pair-sum-in-array) |
